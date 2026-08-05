@@ -173,7 +173,17 @@ export default function ClinicPage() {
                 </div>
               ))}
             </div>
-            <p className="text-center text-slate-500 mt-8 text-sm italic">
+            <div className="mt-4 bg-teal-500/10 border border-teal-500/30 rounded-xl p-5 text-center">
+              <h3 className="font-bold text-teal-300 mb-1">
+                Want brand-new patients too?
+              </h3>
+              <p className="text-sm text-slate-400">
+                I also run ads that fill clinic calendars — after your leak is
+                fixed, so the new patients you pay for don&apos;t slip through
+                the same cracks. Ask me on the call.
+              </p>
+            </div>
+            <p className="text-center text-slate-500 mt-6 text-sm italic">
               We pick one together on the call — the one that gets you the most
               patients back.
             </p>
