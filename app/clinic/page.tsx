@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Clinic AI Sprint — More Booked Patients in 7 Days",
+  title: "Clinic Growth Sprint — More Patients in 7 Days",
   description:
-    "Your clinic is losing patients to missed calls, no-shows, and slow follow-up. In 7 days I find the leak and fix it — done for you, $5,000 flat. One clinic per week.",
+    "I launch ads that bring new patients to your clinic — and make sure every call, click, and message turns into a booked appointment. Done for you, live in 7 days. $5,000 flat. One clinic per week.",
   openGraph: {
-    title: "Clinic AI Sprint — More Booked Patients in 7 Days",
+    title: "Clinic Growth Sprint — More Patients in 7 Days",
     description:
-      "Stop losing patients to missed calls and no-shows. The leak gets fixed in 7 days, done for you. $5,000 flat.",
+      "Ads that bring new patients in, and a front desk that never lets one slip away. Live in 7 days, done for you. $5,000 flat.",
     type: "website",
   },
 };
@@ -54,22 +54,22 @@ export default function ClinicPage() {
               One clinic per week — 1 spot opening now
             </div>
             <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.05] mb-6">
-              Your Front Desk Is{" "}
+              Your Clinic Deserves{" "}
               <span className="bg-gradient-to-r from-teal-400 to-emerald-400 bg-clip-text text-transparent">
-                Leaking Patients.
+                More Patients.
               </span>
             </h1>
             <p className="text-lg md:text-xl text-slate-300 mb-8">
-              In 7 days, I plug the leak — so missed calls, no-shows, and
-              ignored inquiries turn back into booked patients. Done for you.
-              No new tech to learn.
+              In 7 days, I launch ads that bring new patients to your door —
+              and make sure every call, click, and message turns into a booked
+              appointment. Done for you. No new tech to learn.
             </p>
             <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-6 py-3">
               <span className="text-3xl font-extrabold">$5,000</span>
               <span className="text-sm text-slate-400 text-left">
                 flat fee
                 <br />
-                7-day delivery
+                live in 7 days
               </span>
             </div>
             <div className="mt-10 text-slate-500 text-sm animate-bounce">
@@ -78,19 +78,19 @@ export default function ClinicPage() {
           </div>
         </section>
 
-        {/* SLIDE 2 — THE LEAKS */}
+        {/* SLIDE 2 — THE PROBLEM */}
         <section className="relative min-h-[100svh] snap-start flex items-center justify-center">
           <SlideNumber n={2} />
           <div className="max-w-2xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-10 text-center">
-              Where your patients are going
+              Where do your new patients come from today?
             </h2>
             <div className="space-y-4">
               {[
-                "The phone rings while your front desk is busy — that caller books with the clinic down the street",
-                "No-shows punch holes in the schedule, and nobody has time to call them back",
-                "Website and email inquiries sit for hours — people book wherever answers first",
-                "Happy patients never leave reviews; the one unhappy one always does",
+                "Referrals and word of mouth — great, but you can't turn them up when the schedule is light",
+                "People in your area are searching for your care right now — and finding the clinic that advertises",
+                "When someone does call, your front desk is busy — so they book down the street",
+                "Website inquiries sit for hours — people book wherever answers first",
               ].map((item, i) => (
                 <div
                   key={i}
@@ -104,7 +104,7 @@ export default function ClinicPage() {
               ))}
             </div>
             <p className="text-center text-slate-500 mt-8 italic">
-              Every one of these is a patient who wanted to book with you.
+              Your growth shouldn&apos;t depend on luck.
             </p>
           </div>
         </section>
@@ -114,54 +114,56 @@ export default function ClinicPage() {
           <SlideNumber n={3} />
           <div className="max-w-2xl mx-auto px-6 text-center pb-20">
             <div className="text-teal-400 font-bold uppercase tracking-wider text-sm mb-4">
-              The Clinic AI Sprint
+              The Clinic Growth Sprint
             </div>
             <h2 className="text-3xl md:text-5xl font-bold mb-8 leading-tight">
-              One week. One fix.
+              New patients in.
               <br />
-              More booked patients.
+              None slipping away.
             </h2>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
-              We find the single biggest leak in your clinic and I fix it —
-              done for you, in 7 days, tested by your own front desk before a
-              patient ever sees it. It runs quietly in the background. (Yes,
-              it&apos;s AI. No, you don&apos;t have to touch it.)
+              One week, two jobs: I launch ads that put your clinic in front of
+              locals already looking for your care — and I set things up so
+              every one of them gets answered and booked, even when your front
+              desk is slammed. Done for you, tested by your own team before a
+              patient ever sees it. (Yes, there&apos;s AI inside. No, you
+              don&apos;t have to touch it.)
             </p>
           </div>
         </section>
 
-        {/* SLIDE 4 — WHICH PATIENTS DO YOU WANT BACK */}
+        {/* SLIDE 4 — THE ENGINE */}
         <section className="relative min-h-[100svh] snap-start flex items-center justify-center">
           <SlideNumber n={4} />
           <div className="max-w-3xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-10 text-center">
-              Which patients do you want back first?
+              How the patients show up
             </h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
                 {
-                  title: "Never miss another call",
+                  title: "Show up where patients are looking",
+                  desc: "Facebook, Instagram, and Google ads — run for you, aimed at people near your clinic",
+                },
+                {
+                  title: "Turn clicks into consults",
+                  desc: "Visitors get their questions answered and book on the spot, 24/7 — not a form that goes nowhere",
+                },
+                {
+                  title: "Never miss the call",
                   desc: "Every caller gets answered and booked — even when your front desk is with a patient",
                 },
                 {
-                  title: "Fill the no-show gaps",
-                  desc: "Friendly reminders and follow-ups that refill the holes in your schedule",
+                  title: "Keep the schedule full",
+                  desc: "Friendly reminders and follow-ups so the patients you paid to reach actually show up",
                 },
                 {
-                  title: "Book patients while you sleep",
-                  desc: "Website visitors get answers and book a consult on the spot, 24/7",
+                  title: "Become the obvious choice",
+                  desc: "Happy patients get asked for reviews at the right moment — your rating catches up to your care",
                 },
                 {
-                  title: "Get the reviews you've earned",
-                  desc: "Happy patients get asked at the right moment — your Google rating catches up to your care",
-                },
-                {
-                  title: "Hire without losing your evenings",
-                  desc: "Applicants screened and interviews scheduled for you",
-                },
-                {
-                  title: "See it all on one screen",
-                  desc: "Who inquired, who booked, who needs a follow-up — at a glance",
+                  title: "Know exactly what's working",
+                  desc: "Who clicked, who called, who booked — on one screen, so every ad dollar is accounted for",
                 },
               ].map((item, i) => (
                 <div
@@ -173,19 +175,9 @@ export default function ClinicPage() {
                 </div>
               ))}
             </div>
-            <div className="mt-4 bg-teal-500/10 border border-teal-500/30 rounded-xl p-5 text-center">
-              <h3 className="font-bold text-teal-300 mb-1">
-                Want brand-new patients too?
-              </h3>
-              <p className="text-sm text-slate-400">
-                I also run ads that fill clinic calendars — after your leak is
-                fixed, so the new patients you pay for don&apos;t slip through
-                the same cracks. Ask me on the call.
-              </p>
-            </div>
             <p className="text-center text-slate-500 mt-6 text-sm italic">
-              We pick one together on the call — the one that gets you the most
-              patients back.
+              Already getting plenty of inquiries and just losing them? The
+              sprint works that way too — we&apos;ll shape it on the call.
             </p>
           </div>
         </section>
@@ -205,18 +197,18 @@ export default function ClinicPage() {
               {[
                 {
                   day: "Day 1",
-                  title: "Find the leak",
-                  desc: "We look at where patients are slipping away and pick the one fix that brings the most back.",
+                  title: "Find your patients",
+                  desc: "We map who your best patients are, what they're searching for, and where inquiries slip away today.",
                 },
                 {
                   day: "Days 2–5",
-                  title: "I fix it",
-                  desc: "You watch and shape it. Your front desk tests it against real situations — never with real patient records.",
+                  title: "I build and launch",
+                  desc: "Ads go up, and the path from click and call to booked appointment gets built. Your front desk tests everything — never with real patient records.",
                 },
                 {
                   day: "Days 6–7",
-                  title: "Patients start coming back",
-                  desc: "Your team gets trained, it goes live, and I stay on call for 30 days after.",
+                  title: "Patients start arriving",
+                  desc: "Your team gets trained, everything goes live, and I stay on call for 30 days after.",
                 },
               ].map((step, i) => (
                 <div
@@ -245,7 +237,7 @@ export default function ClinicPage() {
             </h2>
             <p className="text-slate-400 text-center mb-10 max-w-xl mx-auto">
               Most of my delivered client work is already in healthcare and
-              wellness.
+              wellness — and I run the ads myself, not through a middleman.
             </p>
             <div className="grid sm:grid-cols-3 gap-4">
               {[
@@ -255,7 +247,7 @@ export default function ClinicPage() {
                 },
                 {
                   stat: "Saskatchewan TMS clinic",
-                  desc: "Patient follow-up that runs without the front desk",
+                  desc: "Marketing and patient follow-up that runs without the front desk",
                 },
                 {
                   stat: "Counselling & wellness practices",
@@ -289,20 +281,20 @@ export default function ClinicPage() {
             <div className="space-y-4">
               {[
                 {
-                  title: "The leak, fixed and live",
-                  desc: "Catching the patients you're currently losing — from Day 7 on. Not a report. Not a plan.",
+                  title: "Ads live and bringing patients",
+                  desc: "Running by Day 7 on Facebook, Instagram, and Google. Not a report. Not a plan.",
                 },
                 {
-                  title: "A front desk that can run it",
-                  desc: "Simple written instructions — no IT department needed, because you don't have one",
+                  title: "A booking path that catches every one",
+                  desc: "Calls answered, clicks booked, no-shows followed up — so the patients you pay to reach actually land",
                 },
                 {
-                  title: "Short training videos",
-                  desc: "For your team today, and every new hire after them",
+                  title: "A team that can run it",
+                  desc: "Simple written instructions and short training videos — no IT department needed, because you don't have one",
                 },
                 {
                   title: "Me, for 30 more days",
-                  desc: "Tweaks, fixes, and questions after launch — included",
+                  desc: "Tweaks, fixes, and questions after launch — included. Want me to keep running the ads after that? We'll set that up on the call.",
                 },
               ].map((item, i) => (
                 <div
@@ -329,7 +321,7 @@ export default function ClinicPage() {
             <h2 className="text-3xl md:text-5xl font-bold mb-8">
               Simple terms
             </h2>
-            <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-8 py-4 mb-8">
+            <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-8 py-4 mb-4">
               <span className="text-4xl font-extrabold">$5,000</span>
               <span className="text-sm text-slate-400 text-left">
                 flat fee — everything
@@ -337,14 +329,22 @@ export default function ClinicPage() {
                 above included
               </span>
             </div>
+            <p className="text-slate-500 text-sm mb-8">
+              Your ad budget is separate and stays in your control — most
+              clinics start around $1–2K/month, paid straight to the ad
+              platforms, not to me.
+            </p>
             <div className="space-y-4 text-left">
               <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
                 <h3 className="font-bold text-teal-300 mb-1">
-                  Straightforward refunds
+                  An honest promise
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  Full refund up to 24 hours before Day 1. Prorated after that.
-                  And if I don&apos;t think I can fix your leak in 7 days,
+                  Nobody can guarantee you an exact number of new patients —
+                  anyone who does is guessing with your money. What I guarantee
+                  is the work: ads live and every inquiry handled by Day 7.
+                  Full refund up to 24 hours before Day 1, prorated after that.
+                  And if I don&apos;t think this can work for your clinic,
                   I&apos;ll tell you on the call — before you pay a dollar.
                 </p>
               </div>
@@ -353,8 +353,9 @@ export default function ClinicPage() {
                   Your patients&apos; privacy comes first
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  Nothing here touches medical care or clinical decisions.
-                  Follow-ups only go to patients who&apos;ve consented (per
+                  Nothing here touches medical care or clinical decisions. Ads
+                  follow the health advertising rules on every platform,
+                  follow-ups only go to patients who&apos;ve consented (per
                   Canadian rules), and we never test with real patient records.
                   Your privacy officer stays in the loop.
                 </p>
@@ -371,9 +372,9 @@ export default function ClinicPage() {
               Ready for a fuller schedule?
             </h2>
             <p className="text-lg md:text-xl text-slate-300 mb-10">
-              A 20-minute call. Bring your patient numbers — I&apos;ll show you
-              where the leak is, and I&apos;ll tell you honestly if this
-              isn&apos;t right for your clinic.
+              A 20-minute call. Bring your numbers — I&apos;ll show you where
+              your next patients are coming from, and I&apos;ll tell you
+              honestly if this isn&apos;t right for your clinic yet.
             </p>
             <a
               href={BOOKING_URL}
