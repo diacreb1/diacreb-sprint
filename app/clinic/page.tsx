@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Clinic AI Sprint — One Working AI System for Your Clinic in 7 Days",
+  title: "Clinic AI Sprint — More Booked Patients in 7 Days",
   description:
-    "A done-with-you sprint for healthcare & wellness clinics. I personally build one AI system — intake bot, no-show reactivation, review engine, or voice agent — live in 7 days. $5,000 flat. One clinic per week.",
+    "Your clinic is losing patients to missed calls, no-shows, and slow follow-up. In 7 days I find the leak and fix it — done for you, $5,000 flat. One clinic per week.",
   openGraph: {
-    title: "Clinic AI Sprint — Ship AI in Your Clinic in 7 Days",
+    title: "Clinic AI Sprint — More Booked Patients in 7 Days",
     description:
-      "Stop losing patients to missed calls and no-shows. One working AI system for your clinic, built with you personally in 7 days. $5,000 flat.",
+      "Stop losing patients to missed calls and no-shows. The leak gets fixed in 7 days, done for you. $5,000 flat.",
     type: "website",
   },
 };
@@ -60,8 +60,9 @@ export default function ClinicPage() {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-slate-300 mb-8">
-              One working AI system for your clinic — built with you
-              personally, live in 7 days.
+              In 7 days, I plug the leak — so missed calls, no-shows, and
+              ignored inquiries turn back into booked patients. Done for you.
+              No new tech to learn.
             </p>
             <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-6 py-3">
               <span className="text-3xl font-extrabold">$5,000</span>
@@ -82,13 +83,13 @@ export default function ClinicPage() {
           <SlideNumber n={2} />
           <div className="max-w-2xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-10 text-center">
-              Sound like your clinic?
+              Where your patients are going
             </h2>
             <div className="space-y-4">
               {[
                 "The phone rings while your front desk is busy — that caller books with the clinic down the street",
-                "No-shows punch holes in the schedule, and nobody has time to chase reactivations",
-                "Website and email inquiries sit for hours before anyone replies",
+                "No-shows punch holes in the schedule, and nobody has time to call them back",
+                "Website and email inquiries sit for hours — people book wherever answers first",
                 "Happy patients never leave reviews; the one unhappy one always does",
               ].map((item, i) => (
                 <div
@@ -103,8 +104,7 @@ export default function ClinicPage() {
               ))}
             </div>
             <p className="text-center text-slate-500 mt-8 italic">
-              These are operations problems — not &quot;hire another
-              admin&quot; problems.
+              Every one of these is a patient who wanted to book with you.
             </p>
           </div>
         </section>
@@ -117,51 +117,51 @@ export default function ClinicPage() {
               The Clinic AI Sprint
             </div>
             <h2 className="text-3xl md:text-5xl font-bold mb-8 leading-tight">
-              One sprint. One system.
+              One week. One fix.
               <br />
-              Live by Day 7.
+              More booked patients.
             </h2>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
-              A done-with-you week where I personally build one working AI
-              system for your clinic — on your real tools, tested by your own
-              front desk. You run the clinic, I bring the system. Scope
-              discipline is the product.
+              We find the single biggest leak in your clinic and I fix it —
+              done for you, in 7 days, tested by your own front desk before a
+              patient ever sees it. It runs quietly in the background. (Yes,
+              it&apos;s AI. No, you don&apos;t have to touch it.)
             </p>
           </div>
         </section>
 
-        {/* SLIDE 4 — PICK YOUR SYSTEM */}
+        {/* SLIDE 4 — WHICH PATIENTS DO YOU WANT BACK */}
         <section className="relative min-h-[100svh] snap-start flex items-center justify-center">
           <SlideNumber n={4} />
           <div className="max-w-3xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-10 text-center">
-              Pick one system. I build it with you.
+              Which patients do you want back first?
             </h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
                 {
-                  title: "Patient Intake & Triage Assistant",
-                  desc: "Answers questions and books consults 24/7, in your clinic's voice",
+                  title: "Never miss another call",
+                  desc: "Every caller gets answered and booked — even when your front desk is with a patient",
                 },
                 {
-                  title: "No-Show Reduction & Reactivation",
-                  desc: "Reminders + consent-first follow-up that refills your schedule",
+                  title: "Fill the no-show gaps",
+                  desc: "Friendly reminders and follow-ups that refill the holes in your schedule",
                 },
                 {
-                  title: "Review & Reputation Engine",
-                  desc: "Asks happy patients for reviews at the right moment",
+                  title: "Book patients while you sleep",
+                  desc: "Website visitors get answers and book a consult on the spot, 24/7",
                 },
                 {
-                  title: "Front-Desk Voice Agent",
-                  desc: "Answers when your team can't — no more voicemail",
+                  title: "Get the reviews you've earned",
+                  desc: "Happy patients get asked at the right moment — your Google rating catches up to your care",
                 },
                 {
-                  title: "Staff Recruitment Pipeline",
-                  desc: "Automated screening and scheduling for hiring",
+                  title: "Hire without losing your evenings",
+                  desc: "Applicants screened and interviews scheduled for you",
                 },
                 {
-                  title: "Clinic Ops Dashboard",
-                  desc: "Inquiries, bookings, and no-shows on one screen",
+                  title: "See it all on one screen",
+                  desc: "Who inquired, who booked, who needs a follow-up — at a glance",
                 },
               ].map((item, i) => (
                 <div
@@ -173,6 +173,10 @@ export default function ClinicPage() {
                 </div>
               ))}
             </div>
+            <p className="text-center text-slate-500 mt-8 text-sm italic">
+              We pick one together on the call — the one that gets you the most
+              patients back.
+            </p>
           </div>
         </section>
 
@@ -181,27 +185,28 @@ export default function ClinicPage() {
           <SlideNumber n={5} />
           <div className="max-w-2xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-4 text-center">
-              The 7-day arc
+              Your week
             </h2>
             <p className="text-slate-400 text-center mb-10">
-              ~90 minutes a day with me, around your patient schedule.
+              ~90 minutes a day, around your patient schedule. I do the heavy
+              lifting.
             </p>
             <div className="space-y-5">
               {[
                 {
                   day: "Day 1",
-                  title: "Blueprint",
-                  desc: "We map where patients leak out, pick the one system, and design how it fits your workflow.",
+                  title: "Find the leak",
+                  desc: "We look at where patients are slipping away and pick the one fix that brings the most back.",
                 },
                 {
                   day: "Days 2–5",
-                  title: "Build & test",
-                  desc: "I build on your real tools while you watch and shape it. Your front desk stress-tests it — with test data, never live patient records.",
+                  title: "I fix it",
+                  desc: "You watch and shape it. Your front desk tests it against real situations — never with real patient records.",
                 },
                 {
                   day: "Days 6–7",
-                  title: "Handoff & launch",
-                  desc: "SOPs, video walkthroughs, final team walkthrough — then it goes live and your 30 days of support begins.",
+                  title: "Patients start coming back",
+                  desc: "Your team gets trained, it goes live, and I stay on call for 30 days after.",
                 },
               ].map((step, i) => (
                 <div
@@ -226,25 +231,25 @@ export default function ClinicPage() {
           <SlideNumber n={6} />
           <div className="max-w-3xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-4 text-center">
-              Built for clinics before
+              Clinics are what I do
             </h2>
             <p className="text-slate-400 text-center mb-10 max-w-xl mx-auto">
-              Healthcare and wellness is where most of my delivered client work
-              already lives.
+              Most of my delivered client work is already in healthcare and
+              wellness.
             </p>
             <div className="grid sm:grid-cols-3 gap-4">
               {[
                 {
                   stat: "Remote therapy platform",
-                  desc: "Three separate engagements — the client came back twice",
+                  desc: "Three separate projects — they came back twice",
                 },
                 {
                   stat: "Saskatchewan TMS clinic",
-                  desc: "Marketing and follow-up automation on GoHighLevel + n8n",
+                  desc: "Patient follow-up that runs without the front desk",
                 },
                 {
                   stat: "Counselling & wellness practices",
-                  desc: "Growth blueprints and a staff recruitment pipeline",
+                  desc: "Growth plans and a hiring pipeline that saved their evenings",
                 },
               ].map((cred, i) => (
                 <div
@@ -259,7 +264,7 @@ export default function ClinicPage() {
               ))}
             </div>
             <p className="text-center text-slate-500 mt-8 text-sm italic">
-              Client names shared on the discovery call, with their permission.
+              Client names shared on the call, with their permission.
             </p>
           </div>
         </section>
@@ -274,20 +279,20 @@ export default function ClinicPage() {
             <div className="space-y-4">
               {[
                 {
-                  title: "1 working AI system",
-                  desc: "Built on your real tools, deployed and live in your clinic",
+                  title: "The leak, fixed and live",
+                  desc: "Catching the patients you're currently losing — from Day 7 on. Not a report. Not a plan.",
                 },
                 {
-                  title: "Plain-English SOPs",
-                  desc: "Your front desk can run, edit, and extend it without me",
+                  title: "A front desk that can run it",
+                  desc: "Simple written instructions — no IT department needed, because you don't have one",
                 },
                 {
-                  title: "Video walkthrough library",
-                  desc: "How it works, how to modify it, how to train new staff",
+                  title: "Short training videos",
+                  desc: "For your team today, and every new hire after them",
                 },
                 {
-                  title: "30 days of support",
-                  desc: "Async access to me for tweaks, fixes, and questions",
+                  title: "Me, for 30 more days",
+                  desc: "Tweaks, fixes, and questions after launch — included",
                 },
               ].map((item, i) => (
                 <div
@@ -329,20 +334,19 @@ export default function ClinicPage() {
                 </h3>
                 <p className="text-slate-400 text-sm">
                   Full refund up to 24 hours before Day 1. Prorated after that.
-                  And if I don&apos;t think your use case ships in 7 days,
-                  I&apos;ll tell you on the call — before you pay.
+                  And if I don&apos;t think I can fix your leak in 7 days,
+                  I&apos;ll tell you on the call — before you pay a dollar.
                 </p>
               </div>
               <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
                 <h3 className="font-bold text-teal-300 mb-1">
-                  Built privacy-first
+                  Your patients&apos; privacy comes first
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  This improves your practice operations — it is not medical
-                  care and makes no clinical claims. Automations are built with
-                  consent requirements (CASL) in mind, data flows designed with
-                  Canadian privacy legislation awareness, and testing uses test
-                  data, never live patient records.
+                  Nothing here touches medical care or clinical decisions.
+                  Follow-ups only go to patients who&apos;ve consented (per
+                  Canadian rules), and we never test with real patient records.
+                  Your privacy officer stays in the loop.
                 </p>
               </div>
             </div>
@@ -354,17 +358,18 @@ export default function ClinicPage() {
           <SlideNumber n={9} />
           <div className="max-w-2xl mx-auto px-6 text-center pb-24">
             <h2 className="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
-              One clinic. This week.
+              Ready for a fuller schedule?
             </h2>
             <p className="text-lg md:text-xl text-slate-300 mb-10">
-              A 20-minute call. I&apos;ll tell you honestly if a sprint
-              isn&apos;t the right move for your clinic.
+              A 20-minute call. Bring your patient numbers — I&apos;ll show you
+              where the leak is, and I&apos;ll tell you honestly if this
+              isn&apos;t right for your clinic.
             </p>
             <a
               href={BOOKING_URL}
               className="inline-block bg-teal-600 hover:bg-teal-500 text-white font-bold px-10 py-5 rounded-xl text-xl shadow-2xl shadow-teal-500/40 transition"
             >
-              Book Your Discovery Call →
+              Book Your 20-Minute Call →
             </a>
             <p className="text-slate-500 mt-6 text-sm">
               Questions? Email{" "}
