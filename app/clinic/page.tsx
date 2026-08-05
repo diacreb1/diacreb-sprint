@@ -1,19 +1,21 @@
 import type { Metadata } from "next";
+import QuizCta from "./QuizCta";
 
 export const metadata: Metadata = {
-  title: "Clinic Growth Sprint — More Patients in 7 Days",
+  title:
+    "Clinic Growth Plan — Everything a $5K/Month Agency Does, For $250 a Week",
   description:
-    "I launch ads that bring new patients to your clinic — and make sure every call, click, and message turns into a booked appointment. Done for you, live in 7 days. One clinic per week.",
+    "Ads that bring new patients to your clinic, and every call, click, and message answered and booked. Done for you. Cancel anytime. No contracts.",
   openGraph: {
-    title: "Clinic Growth Sprint — More Patients in 7 Days",
+    title: "Clinic Growth Plan — More Patients, $250 a Week",
     description:
-      "Ads that bring new patients in, and a front desk that never lets one slip away. Live in 7 days, done for you.",
+      "Everything a $5,000/month marketing agency does for your clinic — for $250 a week. Cancel anytime. No contracts.",
     type: "website",
   },
 };
 
 const BOOKING_URL =
-  "https://calendly.com/diacre/ai-sprint?utm_source=clinic_page&utm_medium=website&utm_campaign=clinic_ai_sprint";
+  "https://calendly.com/diacre/ai-sprint?utm_source=clinic_page&utm_medium=website&utm_campaign=clinic_growth_plan";
 
 function SlideNumber({ n }: { n: number }) {
   return (
@@ -49,28 +51,30 @@ export default function ClinicPage() {
                 for Clinics
               </span>
             </div>
-            <div className="inline-flex items-center gap-2 bg-teal-500/10 border border-teal-500/30 rounded-full px-4 py-1.5 text-sm text-teal-300 mb-8">
-              <span className="w-2 h-2 bg-teal-400 rounded-full animate-pulse" />
-              One clinic per week — 1 spot opening now
-            </div>
             <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.05] mb-6">
-              Your Clinic Deserves{" "}
+              Everything a $5,000/Month Agency Does for Your Clinic.{" "}
               <span className="bg-gradient-to-r from-teal-400 to-emerald-400 bg-clip-text text-transparent">
-                More Patients.
+                For $250 a Week.
               </span>
             </h1>
             <p className="text-lg md:text-xl text-slate-300 mb-8">
-              In 7 days, I launch ads that bring new patients to your door —
-              and make sure every call, click, and message turns into a booked
-              appointment. Done for you. No new tech to learn.
+              Ads that bring new patients to your door — and every call, click,
+              and message answered and booked. Done for you.
             </p>
-            <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-6 py-3">
-              <span className="text-sm text-slate-300">
-                Done for you · Live in 7 days · One flat fee
+            <div className="flex flex-wrap items-center justify-center gap-3 mb-10 text-sm text-slate-300">
+              <span className="bg-slate-900/80 border border-slate-800 rounded-full px-4 py-1.5">
+                Cancel anytime
+              </span>
+              <span className="bg-slate-900/80 border border-slate-800 rounded-full px-4 py-1.5">
+                No contracts
+              </span>
+              <span className="bg-slate-900/80 border border-slate-800 rounded-full px-4 py-1.5">
+                Built only for clinics
               </span>
             </div>
+            <QuizCta bookingUrl={BOOKING_URL} />
             <div className="mt-10 text-slate-500 text-sm animate-bounce">
-              scroll ↓
+              or scroll ↓
             </div>
           </div>
         </section>
@@ -111,7 +115,7 @@ export default function ClinicPage() {
           <SlideNumber n={3} />
           <div className="max-w-2xl mx-auto px-6 text-center pb-20">
             <div className="text-teal-400 font-bold uppercase tracking-wider text-sm mb-4">
-              The Clinic Growth Sprint
+              The Clinic Growth Plan
             </div>
             <h2 className="text-3xl md:text-5xl font-bold mb-8 leading-tight">
               New patients in.
@@ -119,12 +123,11 @@ export default function ClinicPage() {
               None slipping away.
             </h2>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
-              One week, two jobs: I launch ads that put your clinic in front of
-              locals already looking for your care — and I set things up so
+              Two jobs, every single week: I run ads that put your clinic in
+              front of locals already looking for your care — and I make sure
               every one of them gets answered and booked, even when your front
-              desk is slammed. Done for you, tested by your own team before a
-              patient ever sees it. (Yes, there&apos;s AI inside. No, you
-              don&apos;t have to touch it.)
+              desk is slammed. Done for you, tested by your own team. (Yes,
+              there&apos;s AI inside. No, you don&apos;t have to touch it.)
             </p>
           </div>
         </section>
@@ -160,7 +163,7 @@ export default function ClinicPage() {
                 },
                 {
                   title: "Know exactly what's working",
-                  desc: "Who clicked, who called, who booked — on one screen, so every ad dollar is accounted for",
+                  desc: "Who clicked, who called, who booked — one simple weekly number you can read in 10 seconds",
                 },
               ].map((item, i) => (
                 <div
@@ -173,22 +176,22 @@ export default function ClinicPage() {
               ))}
             </div>
             <p className="text-center text-slate-500 mt-6 text-sm italic">
-              Already getting plenty of inquiries and just losing them? The
-              sprint works that way too — we&apos;ll shape it on the call.
+              Because I only work with clinics, your ads start from what
+              already works — not from a blank page.
             </p>
           </div>
         </section>
 
-        {/* SLIDE 5 — THE WEEK */}
+        {/* SLIDE 5 — YOUR FIRST WEEK */}
         <section className="relative min-h-[100svh] snap-start flex items-center justify-center bg-slate-900/30">
           <SlideNumber n={5} />
           <div className="max-w-2xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-4 text-center">
-              Your week
+              Your first week
             </h2>
             <p className="text-slate-400 text-center mb-10">
               ~90 minutes a day, around your patient schedule. I do the heavy
-              lifting.
+              lifting — and after week one, it just runs.
             </p>
             <div className="space-y-5">
               {[
@@ -205,7 +208,7 @@ export default function ClinicPage() {
                 {
                   day: "Days 6–7",
                   title: "Patients start arriving",
-                  desc: "Your team gets trained, everything goes live, and I stay on call for 30 days after.",
+                  desc: "Your team gets trained, everything goes live — and from then on I manage it week after week.",
                 },
               ].map((step, i) => (
                 <div
@@ -268,30 +271,30 @@ export default function ClinicPage() {
           </div>
         </section>
 
-        {/* SLIDE 7 — WHAT YOU GET */}
+        {/* SLIDE 7 — WHAT YOU GET EVERY WEEK */}
         <section className="relative min-h-[100svh] snap-start flex items-center justify-center bg-slate-900/30">
           <SlideNumber n={7} />
           <div className="max-w-2xl mx-auto px-6 pb-20">
             <h2 className="text-3xl md:text-5xl font-bold mb-10 text-center">
-              What you walk away with
+              What $250 a week gets you
             </h2>
             <div className="space-y-4">
               {[
                 {
-                  title: "Ads live and bringing patients",
-                  desc: "Running by Day 7 on Facebook, Instagram, and Google. Not a report. Not a plan.",
+                  title: "Your ads, run for you — every week",
+                  desc: "Written, launched, watched, and improved on Facebook, Instagram, and Google. You never touch Ads Manager.",
                 },
                 {
-                  title: "A booking path that catches every one",
-                  desc: "Calls answered, clicks booked, no-shows followed up — so the patients you pay to reach actually land",
+                  title: "Every inquiry answered and booked",
+                  desc: "Calls, clicks, and messages all land in the schedule — so the patients you pay to reach actually arrive",
                 },
                 {
-                  title: "A team that can run it",
-                  desc: "Simple written instructions and short training videos — no IT department needed, because you don't have one",
+                  title: "One number every week",
+                  desc: "Who clicked, who called, who booked — readable in 10 seconds, no marketing report to decode",
                 },
                 {
-                  title: "Me, for 30 more days",
-                  desc: "Tweaks, fixes, and questions after launch — included. Want me to keep running the ads after that? We'll set that up on the call.",
+                  title: "Walk away whenever",
+                  desc: "No contracts, no lock-in, cancel anytime. I earn the next week every week.",
                 },
               ].map((item, i) => (
                 <div
@@ -311,23 +314,28 @@ export default function ClinicPage() {
           </div>
         </section>
 
-        {/* SLIDE 8 — PRICE, GUARANTEE, PRIVACY */}
+        {/* SLIDE 8 — TERMS, HONESTY, PRIVACY */}
         <section className="relative min-h-[100svh] snap-start flex items-center justify-center">
           <SlideNumber n={8} />
           <div className="max-w-2xl mx-auto px-6 text-center pb-20">
-            <h2 className="text-3xl md:text-5xl font-bold mb-8">
-              Simple terms
+            <h2 className="text-3xl md:text-5xl font-bold mb-3">
+              $250 a week. That&apos;s it.
             </h2>
+            <p className="text-slate-400 mb-8">
+              For most clinics, that&apos;s less than the value of a single new
+              patient a month.
+            </p>
             <div className="space-y-4 text-left">
               <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
                 <h3 className="font-bold text-teal-300 mb-1">
-                  One flat fee, agreed before we start
+                  No fine print
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  No percentage of your ad spend, no long contract, no surprise
-                  fees. Your ad budget stays in your control and goes straight
-                  to the ad platforms — not to me. Exact numbers on the call,
-                  once I&apos;ve seen your clinic.
+                  Your ad budget is separate, stays in your control, and goes
+                  straight to the ad platforms — not to me. There&apos;s a
+                  one-time launch setup for your first week, agreed together on
+                  the call before you pay anything. No percentage of your ad
+                  spend, ever.
                 </p>
               </div>
               <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
@@ -337,10 +345,10 @@ export default function ClinicPage() {
                 <p className="text-slate-400 text-sm">
                   Nobody can guarantee you an exact number of new patients —
                   anyone who does is guessing with your money. What I guarantee
-                  is the work: ads live and every inquiry handled by Day 7.
-                  Full refund up to 24 hours before Day 1, prorated after that.
-                  And if I don&apos;t think this can work for your clinic,
-                  I&apos;ll tell you on the call — before you pay a dollar.
+                  is the work: ads live and every inquiry handled by Day 7, and
+                  you can cancel any week after that. If I don&apos;t think
+                  this can work for your clinic, I&apos;ll tell you on the call
+                  — before you pay a dollar.
                 </p>
               </div>
               <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
