@@ -3,11 +3,11 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Clinic Growth Sprint — More Patients in 7 Days",
   description:
-    "I launch ads that bring new patients to your clinic — and make sure every call, click, and message turns into a booked appointment. Done for you, live in 7 days. $5,000 flat. One clinic per week.",
+    "I launch ads that bring new patients to your clinic — and make sure every call, click, and message turns into a booked appointment. Done for you, live in 7 days. One clinic per week.",
   openGraph: {
     title: "Clinic Growth Sprint — More Patients in 7 Days",
     description:
-      "Ads that bring new patients in, and a front desk that never lets one slip away. Live in 7 days, done for you. $5,000 flat.",
+      "Ads that bring new patients in, and a front desk that never lets one slip away. Live in 7 days, done for you.",
     type: "website",
   },
 };
@@ -65,11 +65,8 @@ export default function ClinicPage() {
               appointment. Done for you. No new tech to learn.
             </p>
             <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-6 py-3">
-              <span className="text-3xl font-extrabold">$5,000</span>
-              <span className="text-sm text-slate-400 text-left">
-                flat fee
-                <br />
-                live in 7 days
+              <span className="text-sm text-slate-300">
+                Done for you · Live in 7 days · One flat fee
               </span>
             </div>
             <div className="mt-10 text-slate-500 text-sm animate-bounce">
@@ -321,20 +318,18 @@ export default function ClinicPage() {
             <h2 className="text-3xl md:text-5xl font-bold mb-8">
               Simple terms
             </h2>
-            <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-slate-800 rounded-xl px-8 py-4 mb-4">
-              <span className="text-4xl font-extrabold">$5,000</span>
-              <span className="text-sm text-slate-400 text-left">
-                flat fee — everything
-                <br />
-                above included
-              </span>
-            </div>
-            <p className="text-slate-500 text-sm mb-8">
-              Your ad budget is separate and stays in your control — most
-              clinics start around $1–2K/month, paid straight to the ad
-              platforms, not to me.
-            </p>
             <div className="space-y-4 text-left">
+              <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
+                <h3 className="font-bold text-teal-300 mb-1">
+                  One flat fee, agreed before we start
+                </h3>
+                <p className="text-slate-400 text-sm">
+                  No percentage of your ad spend, no long contract, no surprise
+                  fees. Your ad budget stays in your control and goes straight
+                  to the ad platforms — not to me. Exact numbers on the call,
+                  once I&apos;ve seen your clinic.
+                </p>
+              </div>
               <div className="bg-slate-950 border border-slate-800 rounded-xl p-5">
                 <h3 className="font-bold text-teal-300 mb-1">
                   An honest promise
