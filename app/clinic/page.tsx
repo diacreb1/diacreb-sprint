@@ -15,6 +15,13 @@ export const metadata: Metadata = {
     description:
       "Everything a $5,000/month marketing agency does for your clinic — for $250 a week. Cancel anytime. No contracts.",
     type: "website",
+    images: ["/opengraph-image"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Clinic Growth Plan — More Patients, $250 a Week",
+    description:
+      "Everything a $5,000/month marketing agency does for your clinic — for $250 a week. Cancel anytime. No contracts.",
   },
 };
 
