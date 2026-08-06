@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
 import QuizCta from "./QuizCta";
+import { SITE_URL, SITE_NAME, CONTACT_EMAIL } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title:
     "Clinic Growth Plan — Everything a $5K/Month Agency Does, For $250 a Week",
   description:
     "Ads that bring new patients to your clinic, and every call, click, and message answered and booked. Done for you. Cancel anytime. No contracts.",
+  alternates: {
+    canonical: "/clinic",
+  },
   openGraph: {
     title: "Clinic Growth Plan — More Patients, $250 a Week",
     description:
@@ -26,8 +30,31 @@ function SlideNumber({ n }: { n: number }) {
 }
 
 export default function ClinicPage() {
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    name: `${SITE_NAME} for Clinics`,
+    url: `${SITE_URL}/clinic`,
+    email: CONTACT_EMAIL,
+    parentOrganization: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    founder: {
+      "@type": "Person",
+      name: "Diacre",
+      url: SITE_URL,
+    },
+    description:
+      "Clinic growth plan: ads that bring new patients to your clinic and every call, click, and message answered and booked. $250 a week, no contracts, cancel anytime.",
+  };
   return (
     <main className="bg-slate-950 text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
       {/* Persistent booking button — visible on every slide */}
       <a
         href={BOOKING_URL}
