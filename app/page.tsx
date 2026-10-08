@@ -1,6 +1,46 @@
+const FAQS = [
+  {
+    q: "What kind of AI systems can you build?",
+    a: "Chatbots for lead gen or support, internal AI copilots, RAG search over your docs, voice agents, workflow automations, custom dashboards with AI insights, GPT-powered form filling — basically anything where an LLM touches your data. If you can describe the use case, I can scope it.",
+  },
+  {
+    q: "Do I need to know anything about AI or coding?",
+    a: "No. You show up with the use case and 90 minutes a day. I handle the stack, the integrations, the debugging. By the end you'll understand what was built and how to maintain it (I make sure of that with the SOPs).",
+  },
+  {
+    q: "What if my use case is too complex for 7 days?",
+    a: "I'll tell you in the application call. Sometimes the right answer is a phased build or a fractional engagement. I'm not going to take your $5K and underdeliver. If we can't realistically ship in 7 days, I'll refund you before we start.",
+  },
+  {
+    q: "Why $5,000?",
+    a: "Because this is 1 week of my time, live, plus 30 days of Slack support, plus all the deliverables. That's not $5K for a chatbot — that's $5K for an AI system that ships. If a freelancer on Upwork can do it for $500, you don't need me.",
+  },
+  {
+    q: "What if I don't have a clear use case yet?",
+    a: "Apply anyway. On the call we'll pressure-test your idea together. If I can't find a shippable angle, I'll point you to cheaper resources. No pressure.",
+  },
+  {
+    q: "Do you offer refunds?",
+    a: "Full refund up to 24 hours before Day 1. After Day 1 starts, prorated refund for undelivered work.",
+  },
+];
+
 export default function Page() {
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQS.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
   return (
     <main className="min-h-screen bg-slate-950 text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       {/* NAV */}
       <nav className="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800">
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -296,32 +336,7 @@ export default function Page() {
             Common questions
           </h2>
           <div className="space-y-6">
-            {[
-              {
-                q: "What kind of AI systems can you build?",
-                a: "Chatbots for lead gen or support, internal AI copilots, RAG search over your docs, voice agents, workflow automations, custom dashboards with AI insights, GPT-powered form filling — basically anything where an LLM touches your data. If you can describe the use case, I can scope it.",
-              },
-              {
-                q: "Do I need to know anything about AI or coding?",
-                a: "No. You show up with the use case and 90 minutes a day. I handle the stack, the integrations, the debugging. By the end you'll understand what was built and how to maintain it (I make sure of that with the SOPs).",
-              },
-              {
-                q: "What if my use case is too complex for 7 days?",
-                a: "I'll tell you in the application call. Sometimes the right answer is a phased build or a fractional engagement. I'm not going to take your $5K and underdeliver. If we can't realistically ship in 7 days, I'll refund you before we start.",
-              },
-              {
-                q: "Why $5,000?",
-                a: "Because this is 1 week of my time, live, plus 30 days of Slack support, plus all the deliverables. That's not $5K for a chatbot — that's $5K for an AI system that ships. If a freelancer on Upwork can do it for $500, you don't need me.",
-              },
-              {
-                q: "What if I don't have a clear use case yet?",
-                a: "Apply anyway. In the call we'll pressure-test your idea together. If I can't find a shippable angle, I'll point you to cheaper resources. No pressure.",
-              },
-              {
-                q: "Do you offer refunds?",
-                a: "Full refund up to 24 hours before Day 1. After Day 1 starts, prorated refund for undelivered work.",
-              },
-            ].map((item, i) => (
+            {FAQS.map((item, i) => (
               <details
                 key={i}
                 className="bg-slate-950 border border-slate-800 rounded-xl p-6 group"
